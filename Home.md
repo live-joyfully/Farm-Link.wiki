@@ -7,10 +7,12 @@ Experience: The user opens the app and is greeted by a nice background picture o
 
 # Technical
 ## Models
-Will be collecting data from users- First name, Last name, email (is user name), password, user location?...
+Will be collecting data from users- First name, Last name, email (is user name), password, user location?...Using mongo DB as my database. 
 
 ## Views-
 Landing page would have a picture of a farm, with a navbar holding the logo, title and sign in/sign up button on right hand corner. There would also be a map? on front page to add location for members.(still unclear as to how this will work_l be using google's API to target user's location.
+
+#Controllers- 
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
