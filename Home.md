@@ -7,14 +7,12 @@ Experience: The user opens the app and is greeted by a nice background picture o
 
 # Technical
 ## Models
-The user would have the option to sign up - so we would be storing their user name and password. 
+
 
 ## Views
-Logo, Title, background photo of farm. Color scheme will be black text (sans serif type font) and transparent sign up form.​
-## Controllers
-What controllers will we need? We will need a log in route to store the user's information.
-
 ​
+## Controllers
+What controllers will we need? 
 ## Other
 I will be using google's API to target user's location.
 ​
